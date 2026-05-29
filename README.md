@@ -39,6 +39,5 @@ If your organisation needs a motivated beginner, I’d love to help.
 ### 📫 How to Reach Me
 - Email: henryougah@gmail.com
 - LinkedIn: www.linkedin.com/in/henryougah
-- Whatsapp: 07464291638
 
 Thanks for visiting my GitHub — more projects coming soon!
